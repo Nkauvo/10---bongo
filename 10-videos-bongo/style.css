@@ -5,10 +5,10 @@
 }
 body{
   font-family: system-ui, -apple-system, sans-serif;
-  background: linear-gradient(180deg,#f6f7fb,#eef2f7);
+  background: linear-gradient(180deg,#6474b3,#c8d1db);
   margin: 0;
   padding: 2rem;
-  color: #111;
+  color: #f1eaea;
 }
 
 h1{ margin: 0 0 1rem 0; font-size: 1.6rem; }
@@ -41,7 +41,7 @@ h1{ margin: 0 0 1rem 0; font-size: 1.6rem; }
   padding-top: 56.25%; /* Mantém proporção 16:9 */
   border-radius: calc(var(--radius) - 4px);
   overflow: hidden;
-  background: #000;
+  background: #ca8d8d;
 }
 /* O CSS abaixo garante que o iframe colado ocupe todo o espaço */
 .video-wrap iframe{
